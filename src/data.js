@@ -9,7 +9,7 @@ export const profile = {
 
     "Outside of code, I like to get hands-on with hardware. I build computers and mod game controllers, which keeps me curious about how things work at every level, from the circuit board to the browser.",
 
-    "When I'm away from the keyboard, you'll find me playing games, spending time with my dog, traveling to new places, or playing guitar. These interests keep me creative and balanced, and they show up in the way I approach my work.",
+    "When I'm away from the keyboard, you'll find me playing games, spending time with my dog, traveling to new places, or playing guitar. These interests keep me creative and they show up in the way I approach my work.",
 
     "I'm currently looking for opportunities where I can contribute to a great team, keep growing as an engineer, and build software that people enjoy using. Take a look at my projects and feel free to get in touch."
   ],
